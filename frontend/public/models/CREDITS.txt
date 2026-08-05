@@ -1,0 +1,15 @@
+3D vehicle models by Kenney (kenney.nl), licensed CC0 (public domain) - no
+attribution legally required, credited here anyway.
+
+- train-kit/subway.glb    <- Kenney "Train Kit" (train-electric-subway-a.glb)
+- train-kit/streetcar.glb <- Kenney "Train Kit" (train-tram-modern.glb)
+- car-kit/bus.glb         <- Kenney "Car Kit" (delivery.glb) - used as a stand-in;
+                             Kenney's free packs don't include a dedicated city bus model.
+
+Layout: car-kit/ and train-kit/ subfolders, each containing its model(s) plus
+the texture atlas (Textures/colormap.png) they reference via relative path -
+keep model + texture together in the same folder or the loader breaks (it
+resolves "Textures/colormap.png" relative to the .glb's own URL).
+
+Source: https://kenney.nl/assets/train-kit
+        https://kenney.nl/assets/car-kit
